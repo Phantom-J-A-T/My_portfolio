@@ -93,7 +93,28 @@ export const PROJECTS: Project[] = [
     live: "https://www.getplugr.com",
     source: "https://github.com/Plugr-HQ/Plugr_Web",
   },
-
+  {
+    id: "bippid",
+    title: "Bippid",
+    kicker: "Your Build in Public agent",
+    discipline: ["web"],
+    year: "2026",
+    role: "Co-builder, full-stack",
+    summary:
+      "A web app that turns real activity from your work tools into ready-to-review LinkedIn and X posts.",
+    body:
+      "Builders do plenty of work worth sharing, but writing about it feels like a second job. Bippid reads activity from the tools a user connects, such as GitHub, Linear, Figma, Slack and Notion, and drafts posts from the specifics. The user chooses what to include, reviews the draft and decides what gets published. It's currently in beta, with access opening through a waitlist.",
+    notes: [
+      "Integrates with five work tools, limited to the sources each user switches on.",
+      "Filters meaningful work from noise before drafting, using a cheaper model per event and a stronger one for the daily draft.",
+      "Nothing is posted without the user's action.",
+      "Voice notes provide an extra input for drafts.",
+    ],
+    stack: ["Next.js", "TypeScript", "NestJS", "Supabase", "Gemini API", "Render"],
+    image: "/work/bippid.png",
+    live: "https://www.bippid.com",
+    source: null,
+  },
   {
     id: "exam-cbt",
     title: "CBT Practice Portal",
@@ -226,6 +247,28 @@ CREATE INDEX idx_bookings_2025_user_id ON bookings_2025(user_id);`,
     },
     live: null,
     source: repo("alx-airbnb-database"),
+  },
+  {
+    id: "edustain",
+    title: "Edustain",
+    kicker: "Know where education needs help first",
+    discipline: ["data", "web"],
+    year: "2026",
+    role: "Team, Data Analyst, Software Engineer",
+    summary:
+      "A data app that ranks 158 countries by educational need and explains why each one ranks where it does.",
+    body:
+      "Built for the 10alytics Hackathon (Education Track), Edustain scores countries on educational vulnerability and tests each rank against 2,000 alternative weightings. It compares countries with similar profiles, generates one-page country briefs with sources and years, and plots educational need against the IMF AI Preparedness Index to show which countries risk falling behind.",
+    notes: [
+      "Explainable vulnerability score, stress-tested across 2,000 weightings.",
+      "One-page country briefs with every figure sourced, plus an optional AI summary grounded in those figures.",
+      "AI-readiness lens identifies 46 countries with both struggling schools and low AI preparedness.",
+      "19 automated tests cover the scoring engine and data, with web and Python scores checked against each other.",
+    ],
+    stack: ["Next.js", "TypeScript", "Tailwind CSS", "Python", "Vercel"],
+    image: "/work/edustain.png",
+    live: "https://edusustain-six.vercel.app",
+    source: "https://github.com/Phantom-J-A-T/EduSustain",
   },
   {
     id: "skoolconnect",
